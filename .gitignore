@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# PDFs (potentially large or sensitive source documents)
+*.pdf
+
+# Evaluation output
+ragas_results.json
+rag_pgvector/ragas_results.json
+
+# pgvector C extension source (third-party, not project code)
+pgvector/
+
+# Environment
+.env
